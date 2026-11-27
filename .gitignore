@@ -1,3 +1,9 @@
 ~$*
 *.asv
 *.zip
+
+# FPGA 仿真时生成的文件
+extensions/E_fpga/data/
+extensions/E_fpga/work/
+extensions/E_fpga/transcript
+*.wlf
